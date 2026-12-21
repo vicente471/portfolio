@@ -1,16 +1,25 @@
-# React + Vite
+# Vicente Santos Varas — Portfolio académico y profesional
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Sitio personal de investigación y desarrollo de software. Presenta líneas de investigación, docencia, formación académica, experiencia en I+D y proyectos de ingeniería.
 
-Currently, two official plugins are available:
+## Desarrollo local
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```sh
+npm ci
+npm run dev
+npm run lint
+npm run build
+```
 
-## React Compiler
+El contenido principal está en `src/App.jsx`. Los recursos existentes (fotografía, imágenes, CV y tesis) se conservan en `public/`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Mantenimiento académico
 
-## Expanding the ESLint configuration
+- Incorporar identificadores ORCID y perfiles bibliográficos cuando estén verificados.
+- Añadir publicaciones con referencia completa, DOI y enlace al editor cuando corresponda.
+- Distinguir manuscritos en preparación, artículos aceptados y publicaciones ya disponibles.
+- Actualizar el CV PDF y el estado del programa doctoral cuando corresponda.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Despliegue
+
+El sitio utiliza Vite, React y Tailwind CSS. El comando existente `npm run deploy` genera y publica la versión estática; revisar los cambios y verificar el build antes de desplegar en el dominio configurado.
